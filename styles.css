@@ -54,3 +54,36 @@ body {
     color: white;
     background-color: #555;
 }
+
+.contenido-contacto {
+    margin-top: 20px;
+    padding: 24px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contenido-contacto h2 {
+    margin-top: 0;
+}
+
+.datos-contacto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.datos-contacto section {
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.datos-contacto h3 {
+    margin-top: 0;
+}
+
+.datos-contacto p {
+    margin-bottom: 0;
+}
